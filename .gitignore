@@ -1,0 +1,17 @@
+# Game files and anything derived from them - never commit
+EXTRACTED/
+PATCH/
+BACKUP/
+FONTS/
+TESTS/
+WORK/
+REPORTS/
+TRANSLATION/
+EXTERNAL_TRANSLATION/
+*.pfs
+*.pfs.*
+*.exe
+*.dll
+__pycache__/
+*.pyc
+*.zip
